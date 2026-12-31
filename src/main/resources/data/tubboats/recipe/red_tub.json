@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "PDP",
+    "PPP"
+  ],
+  "key": {
+    "P": "#minecraft:planks",
+    "D": "minecraft:red_dye"
+  },
+  "result": {
+    "id": "tubboats:red_tub",
+    "count": 1
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "tubboats",
+  "version": "${version}",
+  "name": "Tub Boats",
+  "description": "Plastic tub boats in blue, red, yellow and green.",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.tubboats.TubBoats"
+    ],
+    "client": [
+      "com.example.tubboats.client.TubBoatsClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
